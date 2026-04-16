@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* Container */
+.container {
+    padding: 20px;
+}
+
+/* Heading */
+h1 {
+    font-size: 2.2em;
+    margin-top: 20px;
+}
+
+/* Paragraph */
+p {
+    font-size: 1.1em;
+    margin: 15px 10px;
+    line-height: 1.5;
+}
+
+/* Image */
+img {
+    width: 90%;
+    max-width: 300px;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+/* Button */
+button {
+    margin-top: 20px;
+    padding: 12px 18px;
+    font-size: 1em;
+    border: none;
+    border-radius: 25px;
+    background: white;
+    color: #ff4e50;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Hidden message */
+#surprise {
+    display: none;
+    margin-top: 20px;
+    font-size: 1.2em;
+}
+
+/* Confetti */
+.confetti {
+    position: fixed;
+    width: 8px;
+    height: 8px;
+    top: 0;
+    opacity: 0.7;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(100vh);
+    }
+}
+
+/* Mobile adjustments */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.8em;
+    }
+    p {
+        font-size: 1em;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🎉 Happy Birthday My Love 🎉</h1>
+
+    <p>
+        To my amazing husband ❤️<br>
+        You are my happiness, my strength, and my everything.<br>
+        I’m so lucky to have you in my life.
+    </p>
+
+    <!-- Replace this image -->
+    <img src="your-photo.jpg" alt="Our Memory">
+
+    <p>
+        May your day be filled with love, laughter, and unforgettable moments 🎂✨
+    </p>
+
+    <button onclick="showSurprise()">Tap for Surprise 🎁</button>
+
+    <div id="surprise">
+        💖 I love you more than words can ever say 💖
+    </div>
+</div>
+
+<script>
+function showSurprise() {
+    document.getElementById("surprise").style.display = "block";
+}
+
+/* Confetti Generator */
+const colors = ["#fff", "#ffd700", "#ff4e50", "#00f2fe"];
+
+for (let i = 0; i < 120; i++) {
+    let confetti = document.createElement("div");
+    confetti.classList.add("confetti");
+
+    confetti.style.left = Math.random() * 100 + "vw";
+    confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+    confetti.style.animationDuration = (Math.random() * 3 + 2) + "s";
+
+    document.body.appendChild(confetti);
+}
+</script>
+
+</body>
+</html>
